@@ -48,3 +48,8 @@ In the `*.theme.json` files, these colors are defined at the bottom with all let
 | Tab Gray        | `#CDCFD0` | background of tabs that are not selected, for example in Kate and Dolphin |
 
 Every other color either only appears once or is a shade of a color specified above.
+
+
+# Shades
+
+Shades are variants of the colors above with 20, 40 or 60 percent transparency in front of either shade black or paper white. Their primary use case is as a background.
