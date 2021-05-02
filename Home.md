@@ -1,4 +1,4 @@
-# Welcome to the KDE Breeze for Intellij wiki!
+Welcome to the KDE Breeze for Intellij wiki!
 
 This wiki contains documentation about the colors used in this theme.
 
