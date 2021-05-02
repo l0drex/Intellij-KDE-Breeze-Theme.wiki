@@ -5,3 +5,4 @@ There are many test dialogs to try out, here are some important ones:
 - Standard Panels
 - Validation Dialog Test
 - Test notification
+- Test progress inidcators
