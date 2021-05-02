@@ -42,7 +42,7 @@ I list all colors  with the same tint in one line, ignoring their official name.
 | _Orange_        | `#f47750` | `#d35400` | `#f67400` |           |
 | _Yellow_        | `#fdbc4b` | `#f39c1f` |           | `#c9ce3b` |
 | _Green_         | `#2ecc71` | `#27ae60` | `#10d116` |           |
-| _Turquoise_     | `#1abc9c` | `#16a085` |           |           |
+| _Turquoise_     | `#1abc9c` | `#16a085` | `#1cdc9a` |           |
 
 
 ## Colors added by me
