@@ -34,7 +34,7 @@ The primary selection color is _Plasma Blue_ (`#3daee9`).
 These colors are used for color accents, for example to show errors or colored icons.
 I list all colors  with the same tint in one line, ignoring their official name. Usually, the icon color is something like _Icon Red_, the font is a darker variant of that color in the color chart and accent colors are very saturated colors like _Danger Red_. If there is a color I couldn't figure out where to place, it's under extra.
 
-| Color           | Icon      | Font      | Accent    | Extra     |
+| Color           | Icon      | Darker    | Accent    | Extra     |
 |-----------------|-----------|-----------|-----------|-----------|
 | _Blue_          | `#1d99f3` | `#2980b9` | `#3498db` |           |
 | _Purple_        | `#9b59b6` | `#8e44ad` |           |           |
