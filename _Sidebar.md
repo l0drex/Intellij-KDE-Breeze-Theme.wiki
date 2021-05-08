@@ -3,3 +3,4 @@ Most important color values:
 - cardboard gray: `#eff0f1`
 - charcoal gray: `#31363b`
 - shade black: `#232629`
+- plasma blue: `#3daee9`
