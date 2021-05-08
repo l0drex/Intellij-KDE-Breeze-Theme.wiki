@@ -1,1 +1,0 @@
-This sidebar contains all notes related to development.
